@@ -1,0 +1,103 @@
+:root {
+    color-scheme: light;
+    font-family: system-ui, sans-serif;
+    color: #25231e;
+    background: #f5f3ee;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+}
+
+.catalogue {
+    width: min(100% - 2rem, 60rem);
+    margin-inline: auto;
+    padding-block: clamp(2.5rem, 8vw, 5rem);
+}
+
+.catalogue-header {
+    border-block-end: 2px solid #2c4d3b;
+    padding-block-end: 1rem;
+    margin-block-end: 1.75rem;
+}
+
+h1,
+h2,
+p {
+    margin: 0;
+}
+
+h1,
+h2 {
+    font-family: Georgia, serif;
+    color: #243e31;
+}
+
+h1 {
+    font-size: clamp(2rem, 6vw, 3.75rem);
+    line-height: 1.1;
+    letter-spacing: -0.035em;
+}
+
+.categories {
+    display: grid;
+    gap: 1rem;
+}
+
+.category {
+    background: #fffefa;
+    border: 1px solid #d9d9ca;
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
+
+.category-header {
+    padding: 1.25rem clamp(1rem, 4vw, 1.75rem);
+    background: #edf0e7;
+    border-block-end: 1px solid #d9d9ca;
+}
+
+.category-header h2 {
+    font-size: clamp(1.35rem, 4vw, 1.65rem);
+}
+
+.category-header p {
+    margin-block-start: 0.4rem;
+    color: #4c584c;
+}
+
+.products {
+    margin: 0;
+    padding: 0 clamp(1rem, 4vw, 1.75rem);
+    list-style: none;
+}
+
+.product {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 0.5rem 1rem;
+    align-items: baseline;
+    padding-block: 0.85rem;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+.product + .product {
+    border-block-start: 1px solid #ece9df;
+}
+
+.price {
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+    color: #2c4d3b;
+    white-space: nowrap;
+}
+
+.empty {
+    padding: 1rem clamp(1rem, 4vw, 1.75rem);
+    color: #4c584c;
+}
